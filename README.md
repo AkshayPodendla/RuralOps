@@ -1,61 +1,57 @@
-# 🌾 RuralOps
+# 🌾 RuralOps Platform
 
-> A Secure, Scalable Backend System for Smart Rural Resource Management
+> A Comprehensive, Secure, and Scalable System for Smart Rural Resource Management
 
 ---
 
 ## 📖 Abstract
 
-**RuralOps** is a backend-centric platform engineered to modernize rural operations through secure authentication, role-based access control, and scalable service architecture. It is designed to handle real-world rural workflows with extensibility for future AI-driven automation and analytics.
+**RuralOps** is a full-stack platform engineered to modernize rural operations through secure authentication, role-based access control, and scalable service architecture. It is designed to handle real-world rural workflows with extensibility for future AI-driven automation and analytics.
+
+The platform consists of three main components:
+1. **Backend**: A robust Spring Boot REST API serving as the central source of truth.
+2. **Frontend**: A fast, responsive web portal built with React and Vite.
+3. **Android App**: A native mobile application connecting citizens, workers, and administrators directly to the platform.
 
 ---
 
 ## 🎯 Objectives
 
-* Digitize rural operational workflows
-* Provide secure and role-based system access
-* Enable scalable backend infrastructure
-* Lay foundation for AI-driven enhancements
+* Digitize rural operational workflows across web and mobile.
+* Provide secure and role-based system access for Citizens, Workers, and Admins.
+* Enable scalable backend infrastructure to serve multiple client interfaces.
+* Lay a foundation for AI-driven enhancements such as automated image verification.
 
 ---
 
-## 🧩 Core Features
+## 🏗️ System Architecture & Process Flow
 
-### 🔐 Authentication & Security
+The RuralOps platform follows an industry-standard, multi-tier architecture:
 
-* JWT-based authentication (Access + Refresh tokens)
-* Secure session handling
-* Stateless authorization mechanism
+1. **Centralized Backend First**: The core business logic, database, and security layers are unified in the Spring Boot backend.
+2. **Web Frontend Verification**: The frontend React app provides a web-based dashboard and verifies all backend endpoints are functioning correctly.
+3. **Native Mobile Integration**: The Android app acts as the primary tool for on-the-ground workers and citizens, seamlessly wired to the verified backend APIs.
 
-### 👥 Role-Based Access Control (RBAC)
-
-* Multi-role system (Admin, Worker, Supervisor)
-* Dynamic role switching
-* Fine-grained API protection
-
-### 🏗️ Scalable System Design
-
-* Layered architecture (Controller → Service → Repository)
-* Clean code practices and modular structure
-* RESTful API standards
-
-### 🔄 Token Lifecycle Management
-
-* Refresh token rotation
-* Expiry handling
-* Secure token validation
+This process and order of development ensure high reliability, consistency, and perfect synchronization across all portals.
 
 ---
 
-## 🏛️ System Architecture
+## 📁 Project Structure
 
-The backend follows a **layered architecture pattern**:
+The repository is organized into three main directories, each serving a critical role in the platform:
 
-* **Controller Layer** → API endpoints & request handling
-* **Service Layer** → Business logic & orchestration
-* **Repository Layer** → Database interaction
-* **Security Layer** → JWT filters & authentication
-* **DTO Layer** → Data transfer abstraction
+```text
+RuralOps-Platform/
+├── backend/            # Spring Boot REST API
+│   ├── src/main/java   # Controllers, Services, Repositories, Security
+│   └── pom.xml         # Maven dependencies
+├── frontend/           # Web Portal (React + Vite)
+│   ├── src/            # UI Components, Pages, State Management
+│   └── package.json    # Node dependencies
+└── Android Appp/       # Native Mobile Application
+    ├── app/src/main    # UI Activities, Retrofit API Clients, ViewModels
+    └── build.gradle    # Android build configuration
+```
 
 ---
 
@@ -63,40 +59,23 @@ The backend follows a **layered architecture pattern**:
 
 | Category   | Technology            |
 | ---------- | --------------------- |
-| Backend    | Spring Boot           |
+| Backend    | Spring Boot, Java 17+ |
 | Security   | Spring Security + JWT |
 | Database   | MySQL / PostgreSQL    |
-| Build Tool | Maven                 |
+| Frontend   | React, Vite, Node.js  |
+| Mobile     | Android, Kotlin       |
 | API Design | RESTful APIs          |
-| Language   | Java 17+              |
-
----
-
-## 📁 Project Structure
-
-```
-RuralOps/
-├── controller/      # API endpoints
-├── service/         # Business logic
-├── repository/      # Data access layer
-├── model/           # Entity classes
-├── security/        # JWT & auth filters
-├── config/          # Configuration classes
-├── dto/             # Data transfer objects
-├── util/            # Utility classes
-```
 
 ---
 
 ## 🔐 Authentication Flow
 
-1. User submits credentials
-2. Server validates and issues:
-
+1. User submits credentials via the Web or Android app.
+2. The Backend validates and issues:
    * Access Token (short-lived)
    * Refresh Token (long-lived)
-3. Access Token used for protected APIs
-4. Refresh Token used to renew session
+3. Access Token is used for protected API calls from both web and mobile clients.
+4. Refresh Token is used to renew the session seamlessly.
 
 ---
 
@@ -104,59 +83,41 @@ RuralOps/
 
 ### 📋 Prerequisites
 
-* Java 17+
-* Maven
+* Java 17+ & Maven
+* Node.js & npm (for Frontend)
+* Android Studio (for Mobile App)
 * MySQL / PostgreSQL
-
----
 
 ### ⚙️ Installation
 
+**1. Backend**
 ```bash
-git clone https://github.com/GowthamChiriki/ruralops.git
-cd ruralops
+cd backend
 mvn clean install
 mvn spring-boot:run
 ```
 
----
+**2. Frontend**
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-## 📡 API Reference (Sample)
-
-| Method | Endpoint       | Description       |
-| ------ | -------------- | ----------------- |
-| POST   | /auth/register | Register new user |
-| POST   | /auth/login    | Authenticate user |
-| GET    | /users         | Fetch all users   |
+**3. Android App**
+* Open the `Android Appp` folder in Android Studio.
+* Sync Gradle and run on an emulator or physical device.
 
 ---
 
 ## 🔮 Roadmap
 
-* [ ] AI-based task verification (CNN models)
-* [ ] ML-based workload prediction
-* [ ] Mobile application integration
-* [ ] Cloud deployment (AWS/GCP)
-* [ ] Monitoring & logging (Prometheus, Grafana)
-
----
-
-## 🧠 Future AI Integration
-
-Planned integration of:
-
-* **MobileNetV2** for lightweight verification
-* **EfficientNet** for advanced pattern detection
-* ML pipelines for workload analysis
-
----
-
-## 🛡️ Security Considerations
-
-* Stateless authentication
-* Token expiration & rotation
-* Endpoint-level authorization
-* Input validation & sanitization
+* [x] Backend API development and security implementation.
+* [x] Web Frontend integration and validation.
+* [x] Android Mobile App development and API wiring.
+* [ ] AI-based task verification (CNN models) and image analysis.
+* [ ] ML-based workload prediction.
+* [ ] Cloud deployment (AWS/GCP).
 
 ---
 
@@ -168,38 +129,3 @@ Contributions are welcome.
 2. Create your feature branch
 3. Commit changes
 4. Open a Pull Request
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
-```
-MIT License
-
-Copyright (c) 2026 Gowtham Chiriki
-
-Permission is hereby granted, free of charge, to any person obtaining a copy...
-```
-
----
-
-## 👨‍💻 Author
-
-**Gowtham Chiriki**
-Backend Developer | Spring Boot | System Design
-
-🔗 GitHub: https://github.com/GowthamChiriki
-
----
-
-## 🌟 Acknowledgements
-
-* Open-source community
-* Spring ecosystem
-* Research inspiration for rural digitization
-
----
-
-⭐ *If you find this project valuable, consider starring the repository.*

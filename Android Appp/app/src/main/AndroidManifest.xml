@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".RuralOpsApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ruralops_logo"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RO"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".BackendEndpointHubActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WorkerDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WorkerTasksUpdate"
+            android:exported="false" />
+        <activity
+            android:name=".WorkerTasksDetails"
+            android:exported="false" />
+        <activity
+            android:name=".VaoDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VaoProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VaoComplaintsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VaoWorkersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VaoAssignWorkerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VaoNewComplaintDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VaoAssignedComplaintDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VaoResolvedComplaintDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VaoCitizenApprovalsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Signup"
+            android:exported="true" />
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".UnifiedLoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".CitizenOnboardingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CitizenIdCardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WorkerIdCardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VaoIdCardActivity"
+            android:exported="false" />
+        <activity android:name=".ComplaintDetailActivity" />
+        <activity android:name=".ComplaintImagesActivity" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

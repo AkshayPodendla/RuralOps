@@ -1,0 +1,5 @@
+<!-- bg_circle_light_green.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/green_light"/>
+    <corners android:radius="50dp"/>
+</shape>

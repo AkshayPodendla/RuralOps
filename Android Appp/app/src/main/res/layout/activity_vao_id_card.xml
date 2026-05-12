@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/signup_background"
+    android:paddingTop="24dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_circle_dark"
+            android:padding="12dp"
+            android:src="@drawable/ic_back"
+            app:tint="#000000" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Identity Hub"
+                android:textColor="@color/black"
+                android:textSize="12sp"
+                android:letterSpacing="0.1"
+                android:textAllCaps="true"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Administrative ID"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="22sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:gravity="center_horizontal">
+
+            <FrameLayout
+                android:id="@+id/cardContainer"
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:layout_marginTop="20dp">
+
+                <!-- FRONT -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardFront"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:cardCornerRadius="24dp"
+                    app:cardElevation="20dp"
+                    app:cardBackgroundColor="#1A1C2E">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_card_gloss"
+                            android:alpha="0.1"/>
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="20dp">
+
+                            <ImageView
+                                android:layout_width="200dp"
+                                android:layout_height="200dp"
+                                android:layout_alignParentEnd="true"
+                                android:layout_marginRight="65dp"
+                                android:src="@drawable/ruralops_logo3"
+                                android:alpha="0.08"
+                                app:tint="#FFFFFF"/>
+
+                            <RelativeLayout
+                                android:id="@+id/frontHeader"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content">
+
+                                <ImageView
+                                    android:id="@+id/ivGovLogo"
+                                    android:layout_width="40dp"
+                                    android:layout_height="40dp"
+                                    android:src="@drawable/ic_target"
+                                    app:tint="#6366F1"/>
+
+                                <LinearLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical"
+                                    android:layout_toEndOf="@id/ivGovLogo"
+                                    android:layout_marginStart="14dp">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="RURAL OPERATIONS"
+                                        android:textColor="#6366F1"
+                                        android:textSize="16sp"
+                                        android:textStyle="bold"
+                                        android:letterSpacing="0.1" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="OFFICIAL ADMINISTRATIVE ID"
+                                        android:textColor="#88FFFFFF"
+                                        android:textSize="9sp"
+                                        android:letterSpacing="0.1"
+                                        android:textAllCaps="true"/>
+                                </LinearLayout>
+
+                                <ImageView
+                                    android:layout_width="50dp"
+                                    android:layout_height="35dp"
+                                    android:layout_alignParentEnd="true"
+                                    android:src="@drawable/ic_card_chip"
+                                    android:alpha="0.9"/>
+                            </RelativeLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@id/frontHeader"
+                                android:layout_marginTop="24dp"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <androidx.cardview.widget.CardView
+                                    android:layout_width="90dp"
+                                    android:layout_height="110dp"
+                                    app:cardCornerRadius="16dp"
+                                    app:cardElevation="8dp"
+                                    app:cardBackgroundColor="#0F172A">
+                                    <ImageView
+                                        android:id="@+id/ivVaoPhoto"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:scaleType="centerCrop"
+                                        android:src="@drawable/ic_user" />
+                                </androidx.cardview.widget.CardView>
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical"
+                                    android:layout_marginStart="24dp">
+
+                                    <TextView
+                                        android:id="@+id/tvVaoName"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="ALEXANDER SMITH"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="20sp"
+                                        android:textStyle="bold" />
+
+                                    <TextView
+                                        android:id="@+id/tvVaoVillage"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Pedanandipalle Agraharam"
+                                        android:textColor="#6366F1"
+                                        android:textSize="13sp"
+                                        android:layout_marginTop="2dp"
+                                        android:ellipsize="end"
+                                        android:maxLines="1"/>
+
+                                    <View
+                                        android:layout_width="40dp"
+                                        android:layout_height="2dp"
+                                        android:background="#6366F1"
+                                        android:layout_marginTop="12dp"
+                                        android:alpha="0.5"/>
+
+                                    <GridLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:columnCount="2"
+                                        android:layout_marginTop="12dp">
+
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:text="ROLE"
+                                            android:textColor="#66FFFFFF"
+                                            android:textSize="9sp"
+                                            android:textAllCaps="true"
+                                            android:letterSpacing="0.05"
+                                            android:layout_marginEnd="16dp" />
+
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:text="Admin Officer"
+                                            android:textColor="#E2E8F0"
+                                            android:textSize="12sp" />
+
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:text="DIVISION"
+                                            android:textColor="#66FFFFFF"
+                                            android:textSize="9sp"
+                                            android:textAllCaps="true"
+                                            android:letterSpacing="0.05"
+                                            android:layout_marginTop="6dp" />
+
+                                        <TextView
+                                            android:id="@+id/tvVaoArea"
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:text="Panchayat Div"
+                                            android:textColor="#E2E8F0"
+                                            android:textSize="12sp"
+                                            android:layout_marginTop="6dp" />
+                                    </GridLayout>
+                                </LinearLayout>
+                            </LinearLayout>
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentBottom="true">
+
+                                <LinearLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="AUTHORITY IDENTIFIER"
+                                        android:textColor="#66FFFFFF"
+                                        android:textSize="8sp"
+                                        android:letterSpacing="0.1"
+                                        android:textAllCaps="true"/>
+
+                                    <TextView
+                                        android:id="@+id/tvVaoId"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="VAO-0000-0000"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="15sp"
+                                        android:fontFamily="monospace"
+                                        android:textStyle="bold" />
+                                </LinearLayout>
+
+                                <androidx.cardview.widget.CardView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    app:cardCornerRadius="8dp"
+                                    app:cardBackgroundColor="#226366F1"
+                                    app:cardElevation="0dp">
+                                    <LinearLayout
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:paddingHorizontal="10dp"
+                                        android:paddingVertical="5dp"
+                                        android:gravity="center_vertical">
+                                        <View
+                                            android:layout_width="6dp"
+                                            android:layout_height="6dp"
+                                            android:background="@drawable/bg_circle_indigo_light"
+                                            android:layout_marginEnd="6dp" />
+                                        <TextView
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:text="AUTHORIZED"
+                                            android:textColor="#6366F1"
+                                            android:textSize="10sp"
+                                            android:textStyle="bold"
+                                            android:letterSpacing="0.05" />
+                                    </LinearLayout>
+                                </androidx.cardview.widget.CardView>
+                            </RelativeLayout>
+                        </RelativeLayout>
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- BACK -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardBack"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:visibility="gone"
+                    app:cardCornerRadius="24dp"
+                    app:cardElevation="20dp"
+                    app:cardBackgroundColor="#1A1C2E">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_card_gloss"
+                            android:alpha="0.05"/>
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                            <!-- Magnetic Stripe -->
+                            <View
+                                android:id="@+id/magneticStripe"
+                                android:layout_width="match_parent"
+                                android:layout_height="44dp"
+                                android:background="#050A0F"
+                                android:layout_marginTop="16dp" />
+
+                            <!-- Header Section -->
+                            <LinearLayout
+                                android:id="@+id/backHeader"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:layout_below="@id/magneticStripe"
+                                android:layout_marginTop="16dp"
+                                android:layout_marginStart="20dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="RURAL OPERATIONS PLATFORM"
+                                    android:textColor="#6366F1"
+                                    android:textSize="13sp"
+                                    android:textStyle="bold"
+                                    android:letterSpacing="0.08" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="GOVERNMENT OF INDIA · VAO AUTHORITY"
+                                    android:textColor="#88FFFFFF"
+                                    android:textSize="9sp"
+                                    android:layout_marginTop="2dp" />
+                            </LinearLayout>
+
+                            <!-- Details Section -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:layout_below="@id/backHeader"
+                                android:layout_marginTop="16dp"
+                                android:layout_marginStart="20dp"
+                                android:layout_marginEnd="100dp">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="horizontal"
+                                    android:layout_marginBottom="6dp">
+                                    <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="VAO ID" android:textColor="#66FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                                    <TextView android:id="@+id/tvCardBackVaoId" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VAO-0000" android:textColor="#E2E8F0" android:textSize="12sp" />
+                                </LinearLayout>
+
+                                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                                    <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="FULL NAME" android:textColor="#66FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                                    <TextView android:id="@+id/tvCardBackVaoName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VAO Name" android:textColor="#E2E8F0" android:textSize="12sp" />
+                                </LinearLayout>
+
+                                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                                    <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="QUALIFICATION" android:textColor="#66FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                                    <TextView android:id="@+id/tvCardBackVaoQual" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Degree" android:textColor="#E2E8F0" android:textSize="12sp" />
+                                </LinearLayout>
+
+                                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                                    <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="VILLAGE" android:textColor="#66FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                                    <TextView android:id="@+id/tvCardBackVaoVillage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Village" android:textColor="#E2E8F0" android:textSize="12sp" />
+                                </LinearLayout>
+
+                                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                                    <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="ISSUED" android:textColor="#66FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                                    <TextView android:id="@+id/tvCardBackVaoIssued" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="05/2026" android:textColor="#E2E8F0" android:textSize="12sp" />
+                                </LinearLayout>
+
+                                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                                    <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="OFFICE" android:textColor="#66FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                                    <TextView android:id="@+id/tvCardBackVaoOffice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Panchayat Office" android:textColor="#E2E8F0" android:textSize="12sp" />
+                                </LinearLayout>
+                            </LinearLayout>
+
+                            <!-- Large Seal -->
+                            <ImageView
+                                android:layout_width="130dp"
+                                android:layout_height="130dp"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginEnd="12dp"
+                                android:layout_marginBottom="12dp"
+                                android:src="@drawable/ruralops_logo3"
+                                android:alpha="0.3"
+                                app:tint="#FFFFFF" />
+
+                            <!-- Footer Text -->
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentBottom="true"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginBottom="6dp"
+                                android:text="ISSUED UNDER THE RURAL OPS AUTHORITY ACT. UNAUTHORISED USE IS A PUNISHABLE OFFENCE."
+                                android:textColor="#22B0CCDD"
+                                android:textSize="7sp" />
+                        </RelativeLayout>
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+            </FrameLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDownload"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_gravity="bottom"
+                android:layout_marginTop="40dp"
+                android:layout_marginBottom="24dp"
+                android:text="Export Digital Identity"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:cornerRadius="20dp"
+                app:backgroundTint="#6366F1"
+                app:icon="@drawable/ic_download"
+                app:iconTint="#FFFFFF"
+                app:iconSize="24dp"
+                app:iconPadding="12dp"
+                app:elevation="8dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

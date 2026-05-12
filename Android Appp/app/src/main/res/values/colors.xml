@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="glass">#20FFFFFF</color>
+
+    <!-- Primary Colors -->
+    <color name="green_primary">#22c55e</color>
+    <color name="green_dark">#16a34a</color>
+    <color name="green_light">#86efac</color>
+    <color name="green_50">#f0fdf4</color>
+    <color name="green_100">#dcfce7</color>
+    <color name="green_200">#bbf7d0</color>
+    <color name="green_300">#86efac</color>
+    <color name="green_400">#4ade80</color>
+
+
+
+    <!-- Secondary Colors -->
+    <color name="blue_primary">#3b82f6</color>
+    <color name="blue_light">#93c5fd</color>
+    <color name="blue_50">#eff6ff</color>
+    <color name="blue_100">#dbeafe</color>
+    <color name="blue_200">#bfdbfe</color>
+    <color name="blue_300">#93c5fd</color>
+    <color name="blue_400">#60a5fa</color>
+
+    <color name="orange_primary">#f97316</color>
+    <color name="orange_light">#fdba74</color>
+    <color name="orange_50">#fff7ed</color>
+    <color name="orange_100">#ffedd5</color>
+    <color name="orange_200">#fed7aa</color>
+
+
+    <color name="red_primary">#ef4444</color>
+    <color name="red_light">#fca5a5</color>
+    <color name="red_50">#fef2f2</color>
+    <color name="red_100">#fee2e2</color>
+    <color name="red_200">#fecaca</color>
+
+    <color name="yellow_primary">#eab308</color>
+    <color name="yellow_light">#fde047</color>
+    <color name="yellow_50">#fefce8</color>
+    <color name="yellow_100">#fef9c3</color>
+
+    <color name="purple_50">#faf5ff</color>
+    <color name="purple_100">#f3e8ff</color>
+
+    <color name="purple_primary">#7c3aed</color>
+
+    <color name="pink_50">#fdf2f8</color>
+    <color name="pink_100">#fce7f3</color>
+
+    <color name="amber_50">#fffbeb</color>
+    <color name="amber_100">#fef3c7</color>
+    <color name="amber_200">#fde68a</color>
+
+    <!-- Gray Scale -->
+    <color name="gray_50">#f9fafb</color>
+    <color name="gray_100">#f3f4f6</color>
+    <color name="gray_200">#e5e7eb</color>
+    <color name="gray_300">#d1d5db</color>
+    <color name="gray_400">#9ca3af</color>
+    <color name="gray_500">#6b7280</color>
+    <color name="gray_600">#4b5563</color>
+    <color name="gray_700">#374151</color>
+    <color name="gray_800">#1f2937</color>
+    <color name="gray_900">#111827</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#f9fafb</color>
+    <color name="surface_white">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4b5563</color>
+    <color name="text_hint">#9ca3af</color>
+
+    <!-- Status Bar -->
+    <color name="status_bar">#FFFFFF</color>
+
+    <!-- Shadow -->
+    <color name="shadow_light">#1A000000</color>
+
+
+    <color name="orange">#F59E0B</color>
+    <color name="red">#EF4444</color>
+
+    <color name="gray_bg">#F3F4F6</color>
+    <color name="gray_text">#6B7280</color>
+
+    <color name="brand_green_dark">#1B4D3E</color>
+    <color name="brand_green_primary">#1B8D4E</color>
+    <color name="bg_light_green">#D1E9D2</color>
+    <color name="text_grey_hint">#999999</color>
+    <color name="text_grey_body">#666666</color>
+
+    <color name="primary_green">#1A8754</color>
+    <color name="accent_green">#38B273</color>
+    <color name="bg_light_green_2">#F1F8F4</color>
+    <color name="priority_high_bg">#FFE9E9</color>
+    <color name="priority_high_text">#D32F2F</color>
+    <color name="priority_low_bg">#E8F5E9</color>
+    <color name="priority_low_text">#2E7D32</color>
+
+    <color name="portal_green">#145A32</color>
+    <color name="task_orange">#E67E22</color>
+    <color name="issue_blue">#3498DB</color>
+    <color name="team_green">#27AE60</color>
+    <color name="report_purple">#8E44AD</color>
+    <color name="bg_light_gray">#F8F9F9</color>
+
+</resources>

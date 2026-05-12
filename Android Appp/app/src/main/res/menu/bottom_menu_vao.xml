@@ -1,0 +1,28 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_vao_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_vao_citizens"
+        android:icon="@drawable/ic_user"
+        android:title="Citizens" />
+
+    <item
+        android:id="@+id/nav_vao_complaints"
+        android:icon="@drawable/ic_file_text"
+        android:title="Complaints" />
+
+    <item
+        android:id="@+id/nav_vao_workers"
+        android:icon="@drawable/ic_user"
+        android:title="Workers" />
+
+    <item
+        android:id="@+id/nav_vao_profile"
+        android:icon="@drawable/ic_user"
+        android:title="Profile" />
+
+</menu>

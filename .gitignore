@@ -1,0 +1,13 @@
+*.env
+.env
+.env.*
+node_modules/
+dist/
+build/
+.DS_Store
+**/.gradle-user-home/
+**/.gradle/
+**/build/
+**/app/build/
+**/.idea/
+**/.cxx/

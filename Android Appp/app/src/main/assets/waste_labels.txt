@@ -1,0 +1,11 @@
+plastic
+paper
+metal
+glass
+organic
+mixed
+dirty
+cardboard
+wood
+textile
+rubber
